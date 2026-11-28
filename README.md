@@ -1,6 +1,6 @@
 # Chantelle Quarshie
 
-Data Analyst & Data Visualisation Professional, based in London.
+Data Analyst / Product Strategist Analyst, based in London.
 
 Portfolio: https://chantelle-quarshie.github.io/
 
